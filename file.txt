@@ -1,0 +1,8 @@
+1. Run command "docker build --no-cache -t react-docker . "
+2. Make sure at package.json "dev": "vite --host" set
+3. Run command "docker run --name devOps -p 5173:5173 -v "$(pwd):/app" -v /app/node_modules react-docker "
+
+Publish Docker Image + Compose
+1. docker login
+2. docker tag react-docker franzvincenttogonon/react-docker
+3. docker push franzvincenttogonon/react-docker

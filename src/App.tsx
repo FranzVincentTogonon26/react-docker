@@ -1,5 +1,5 @@
 function App() {
-  return <main className="">Helloe</main>;
+  return <main className="">Hello world</main>;
 }
 
 export default App;
